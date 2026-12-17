@@ -1,0 +1,2237 @@
+{
+  "year": 2026,
+  "months": {
+    "10": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "ling****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "3621212.14"
+        },
+        {
+          "rank": 2,
+          "username": "dee***",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "3512340.01"
+        },
+        {
+          "rank": 3,
+          "username": "may***",
+          "region": "SG",
+          "game": "icn-slot_spade",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "3328521.69"
+        },
+        {
+          "rank": 4,
+          "username": "engh****",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "3002557.15"
+        },
+        {
+          "rank": 5,
+          "username": "tyy***",
+          "region": "MY",
+          "game": "icn-slot_pgs",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "2520699.66"
+        },
+        {
+          "rank": 6,
+          "username": "boey****",
+          "region": "SG",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "2175163.00"
+        },
+        {
+          "rank": 7,
+          "username": "sula****",
+          "region": "MY",
+          "game": "icn-slot_joker",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "2086895.36"
+        },
+        {
+          "rank": 8,
+          "username": "elly2*****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "1772340.86"
+        },
+        {
+          "rank": 9,
+          "username": "beau****",
+          "region": "MY",
+          "game": "icn-slot_spade",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "1543007.72"
+        },
+        {
+          "rank": 10,
+          "username": "chie****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "1376047.30"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "ro**",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "10870962.32"
+        },
+        {
+          "rank": 2,
+          "username": "jtym****",
+          "region": "SG",
+          "game": "icn-casino_evo",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "9796003.87"
+        },
+        {
+          "rank": 3,
+          "username": "she***",
+          "region": "SG",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "8405158.68"
+        },
+        {
+          "rank": 4,
+          "username": "alex****",
+          "region": "MY",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "8004496.98"
+        },
+        {
+          "rank": 5,
+          "username": "fati****",
+          "region": "SG",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "7821572.64"
+        },
+        {
+          "rank": 6,
+          "username": "siew****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "7510127.59"
+        },
+        {
+          "rank": 7,
+          "username": "Christ******",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "7120496.73"
+        },
+        {
+          "rank": 8,
+          "username": "chri****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "6626937.41"
+        },
+        {
+          "rank": 9,
+          "username": "kimi****",
+          "region": "SG",
+          "game": "icn-casino_evo",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "6491973.70"
+        },
+        {
+          "rank": 10,
+          "username": "joey****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "5200152.09"
+        }
+      ]
+    },
+    "11": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "dee***",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "5099431.80"
+        },
+        {
+          "rank": 2,
+          "username": "ling****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "4759180.26"
+        },
+        {
+          "rank": 3,
+          "username": "shu***",
+          "region": "SG",
+          "game": "icn-slot_megah5",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "4358971.25"
+        },
+        {
+          "rank": 4,
+          "username": "ay**",
+          "region": "SG",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "4292403.85"
+        },
+        {
+          "rank": 5,
+          "username": "amel****",
+          "region": "MY",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "4043299.53"
+        },
+        {
+          "rank": 6,
+          "username": "sula****",
+          "region": "MY",
+          "game": "icn-slot_joker",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "3231502.77"
+        },
+        {
+          "rank": 7,
+          "username": "may***",
+          "region": "SG",
+          "game": "icn-slot_spade",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "2553304.41"
+        },
+        {
+          "rank": 8,
+          "username": "elly2*****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "1609561.07"
+        },
+        {
+          "rank": 9,
+          "username": "chie****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "1427008.90"
+        },
+        {
+          "rank": 10,
+          "username": "engh****",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "1361806.29"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "Christ******",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "8986225.04"
+        },
+        {
+          "rank": 2,
+          "username": "ro**",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "7769360.40"
+        },
+        {
+          "rank": 3,
+          "username": "hong****",
+          "region": "SG",
+          "game": "icn-casino_sexy_baccarat",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "6762601.42"
+        },
+        {
+          "rank": 4,
+          "username": "she***",
+          "region": "SG",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "6032325.58"
+        },
+        {
+          "rank": 5,
+          "username": "alex****",
+          "region": "MY",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "5764888.21"
+        },
+        {
+          "rank": 6,
+          "username": "ve**",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "5231325.03"
+        },
+        {
+          "rank": 7,
+          "username": "jtym****",
+          "region": "SG",
+          "game": "icn-casino_evo",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "4236187.27"
+        },
+        {
+          "rank": 8,
+          "username": "fati****",
+          "region": "SG",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "4166297.53"
+        },
+        {
+          "rank": 9,
+          "username": "chri****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "4090832.15"
+        },
+        {
+          "rank": 10,
+          "username": "jun***",
+          "region": "SG",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "3864244.30"
+        }
+      ]
+    },
+    "12": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "ling****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "1855092.56"
+        },
+        {
+          "rank": 2,
+          "username": "ming****",
+          "region": "SG",
+          "game": "icn-slot_bng",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "1522021.36"
+        },
+        {
+          "rank": 3,
+          "username": "yong****",
+          "region": "SG",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "1521607.42"
+        },
+        {
+          "rank": 4,
+          "username": "dee***",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "1433358.91"
+        },
+        {
+          "rank": 5,
+          "username": "amel****",
+          "region": "MY",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "1251630.53"
+        },
+        {
+          "rank": 6,
+          "username": "fa**",
+          "region": "MY",
+          "game": "icn-slot_fs",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "1242466.29"
+        },
+        {
+          "rank": 7,
+          "username": "sula****",
+          "region": "MY",
+          "game": "icn-slot_joker",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "1223257.54"
+        },
+        {
+          "rank": 8,
+          "username": "engh****",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "1217625.61"
+        },
+        {
+          "rank": 9,
+          "username": "chie****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "1193592.00"
+        },
+        {
+          "rank": 10,
+          "username": "tyy***",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "933662.41"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "ro**",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "6985611.92"
+        },
+        {
+          "rank": 2,
+          "username": "Christ******",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "6668726.57"
+        },
+        {
+          "rank": 3,
+          "username": "lily****",
+          "region": "SG",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "5730789.18"
+        },
+        {
+          "rank": 4,
+          "username": "hong****",
+          "region": "SG",
+          "game": "icn-casino_sexy_baccarat",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "5548463.39"
+        },
+        {
+          "rank": 5,
+          "username": "jingl*****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "4246252.94"
+        },
+        {
+          "rank": 6,
+          "username": "alex****",
+          "region": "MY",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "3801796.71"
+        },
+        {
+          "rank": 7,
+          "username": "ve**",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "3137114.52"
+        },
+        {
+          "rank": 8,
+          "username": "jonhn*****",
+          "region": "SG",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "2554512.57"
+        },
+        {
+          "rank": 9,
+          "username": "she***",
+          "region": "SG",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "2224689.15"
+        },
+        {
+          "rank": 10,
+          "username": "chri****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "1938258.29"
+        }
+      ]
+    },
+    "01": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "yee***",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "1957859.25"
+        },
+        {
+          "rank": 2,
+          "username": "rick****",
+          "region": "SG",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "1731421.13"
+        },
+        {
+          "rank": 3,
+          "username": "mohdr*****",
+          "region": "MY",
+          "game": "icn-slot_skywind_group",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "1704824.71"
+        },
+        {
+          "rank": 4,
+          "username": "pinky*****",
+          "region": "SG",
+          "game": "icn-slot_betsoft",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "1689628.50"
+        },
+        {
+          "rank": 5,
+          "username": "meil****",
+          "region": "MY",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "1657239.44"
+        },
+        {
+          "rank": 6,
+          "username": "izn***",
+          "region": "MY",
+          "game": "icn-slot_ygg",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "1648800.87"
+        },
+        {
+          "rank": 7,
+          "username": "huan****",
+          "region": "MY",
+          "game": "icn-slot_ygg",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "1631810.37"
+        },
+        {
+          "rank": 8,
+          "username": "yong****",
+          "region": "SG",
+          "game": "icn-slot_megah5",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "1498671.51"
+        },
+        {
+          "rank": 9,
+          "username": "chrisc******",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "1382726.07"
+        },
+        {
+          "rank": 10,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_bng",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "1241702.75"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "nicch*****",
+          "region": "SG",
+          "game": "icn-casino_bg_gaming",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "73764650.91"
+        },
+        {
+          "rank": 2,
+          "username": "robi****",
+          "region": "MY",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "72031348.50"
+        },
+        {
+          "rank": 3,
+          "username": "oliv****",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "70359560.13"
+        },
+        {
+          "rank": 4,
+          "username": "jamest******",
+          "region": "SG",
+          "game": "icn-casino_bg_gaming",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "70135321.94"
+        },
+        {
+          "rank": 5,
+          "username": "faliq*****",
+          "region": "MY",
+          "game": "icn-casino_miki",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "69390859.69"
+        },
+        {
+          "rank": 6,
+          "username": "allen*****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "69068530.52"
+        },
+        {
+          "rank": 7,
+          "username": "alif****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "64619788.01"
+        },
+        {
+          "rank": 8,
+          "username": "ivan****",
+          "region": "SG",
+          "game": "icn-casino_vivo",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "60083394.06"
+        },
+        {
+          "rank": 9,
+          "username": "ongwee******",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "56706432.09"
+        },
+        {
+          "rank": 10,
+          "username": "jkta****",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "50212045.31"
+        }
+      ]
+    },
+    "02": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "ongch*****",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "2934621.59"
+        },
+        {
+          "rank": 2,
+          "username": "rick****",
+          "region": "SG",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "2738083.24"
+        },
+        {
+          "rank": 3,
+          "username": "joen****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "2605354.49"
+        },
+        {
+          "rank": 4,
+          "username": "faiza*****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "2516306.29"
+        },
+        {
+          "rank": 5,
+          "username": "izn***",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "2462775.86"
+        },
+        {
+          "rank": 6,
+          "username": "hong****",
+          "region": "MY",
+          "game": "icn-slot_jiligames",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "2450635.73"
+        },
+        {
+          "rank": 7,
+          "username": "chrisc******",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "2329413.28"
+        },
+        {
+          "rank": 8,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_bng",
+          "bonusMYR": "388.00",
+          "bonusSGD": "0.00",
+          "validAmount": "2130659.74"
+        },
+        {
+          "rank": 9,
+          "username": "meil****",
+          "region": "MY",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "1945728.17"
+        },
+        {
+          "rank": 10,
+          "username": "chie****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "1478780.00"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "nicch*****",
+          "region": "SG",
+          "game": "icn-casino_bg_gaming",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "44437276.95"
+        },
+        {
+          "rank": 2,
+          "username": "jamest******",
+          "region": "SG",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "42186309.65"
+        },
+        {
+          "rank": 3,
+          "username": "allen*****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "41990203.47"
+        },
+        {
+          "rank": 4,
+          "username": "shane*****",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "39265921.36"
+        },
+        {
+          "rank": 5,
+          "username": "robi****",
+          "region": "MY",
+          "game": "icn-casino_sexy_baccarat",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "38514825.86"
+        },
+        {
+          "rank": 6,
+          "username": "franki******",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "35397426.82"
+        },
+        {
+          "rank": 7,
+          "username": "alif****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "34778232.28"
+        },
+        {
+          "rank": 8,
+          "username": "ivan****",
+          "region": "SG",
+          "game": "icn-casino_vivo",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "34429910.13"
+        },
+        {
+          "rank": 9,
+          "username": "jkta****",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "28338440.63"
+        },
+        {
+          "rank": 10,
+          "username": "mayn****",
+          "region": "SG",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "25478111.27"
+        }
+      ]
+    },
+    "03": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "ongch*****",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "3807272.06"
+        },
+        {
+          "rank": 2,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_bng",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "3713552.99"
+        },
+        {
+          "rank": 3,
+          "username": "yongsh******",
+          "region": "MY",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "3696939.66"
+        },
+        {
+          "rank": 4,
+          "username": "chrisc******",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "3531228.03"
+        },
+        {
+          "rank": 5,
+          "username": "nina****",
+          "region": "SG",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "3470801.49"
+        },
+        {
+          "rank": 6,
+          "username": "joen****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "3278842.51"
+        },
+        {
+          "rank": 7,
+          "username": "rick****",
+          "region": "SG",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "3026726.07"
+        },
+        {
+          "rank": 8,
+          "username": "chon****",
+          "region": "MY",
+          "game": "icn-slot_megah5",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "2869174.93"
+        },
+        {
+          "rank": 9,
+          "username": "faiza*****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "2353576.94"
+        },
+        {
+          "rank": 10,
+          "username": "chie****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "1844429.60"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "jamest******",
+          "region": "SG",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "22278069.69"
+        },
+        {
+          "rank": 2,
+          "username": "shane*****",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "21284375.83"
+        },
+        {
+          "rank": 3,
+          "username": "melvin******",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "20717804.58"
+        },
+        {
+          "rank": 4,
+          "username": "ivan****",
+          "region": "SG",
+          "game": "icn-casino_vivo",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "19579612.23"
+        },
+        {
+          "rank": 5,
+          "username": "nicch*****",
+          "region": "SG",
+          "game": "icn-casino_bg_gaming",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "18478986.02"
+        },
+        {
+          "rank": 6,
+          "username": "robi****",
+          "region": "MY",
+          "game": "icn-casino_sexy_baccarat",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "17985110.97"
+        },
+        {
+          "rank": 7,
+          "username": "meena*****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "17956265.23"
+        },
+        {
+          "rank": 8,
+          "username": "allen*****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "16861052.20"
+        },
+        {
+          "rank": 9,
+          "username": "franci******",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "15130393.17"
+        },
+        {
+          "rank": 10,
+          "username": "steph*****",
+          "region": "MY",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "15005133.29"
+        }
+      ]
+    },
+    "04": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "3557673.19"
+        },
+        {
+          "rank": 2,
+          "username": "cece****",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "3387780.54"
+        },
+        {
+          "rank": 3,
+          "username": "ongch*****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "3269300.52"
+        },
+        {
+          "rank": 4,
+          "username": "leewa*****",
+          "region": "SG",
+          "game": "icn-slot_megah5",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "2963993.35"
+        },
+        {
+          "rank": 5,
+          "username": "yongsh******",
+          "region": "MY",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "2759527.98"
+        },
+        {
+          "rank": 6,
+          "username": "rick****",
+          "region": "SG",
+          "game": "icn-slot_bng",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "2647885.58"
+        },
+        {
+          "rank": 7,
+          "username": "meil****",
+          "region": "MY",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "2383833.89"
+        },
+        {
+          "rank": 8,
+          "username": "yee***",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "1806725.79"
+        },
+        {
+          "rank": 9,
+          "username": "chrisc******",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "1470574.78"
+        },
+        {
+          "rank": 10,
+          "username": "elly2*****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "1281043.87"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "denn****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "67129990.89"
+        },
+        {
+          "rank": 2,
+          "username": "cammyw******",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "63240035.63"
+        },
+        {
+          "rank": 3,
+          "username": "alee****",
+          "region": "SG",
+          "game": "icn-casino_bg_gaming",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "59457997.12"
+        },
+        {
+          "rank": 4,
+          "username": "robi****",
+          "region": "MY",
+          "game": "icn-casino_sexy_baccarat",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "59031377.52"
+        },
+        {
+          "rank": 5,
+          "username": "allen*****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "57240830.76"
+        },
+        {
+          "rank": 6,
+          "username": "jamest******",
+          "region": "SG",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "50863172.45"
+        },
+        {
+          "rank": 7,
+          "username": "melvin******",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "48009048.04"
+        },
+        {
+          "rank": 8,
+          "username": "steph*****",
+          "region": "MY",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "38881182.22"
+        },
+        {
+          "rank": 9,
+          "username": "mayn****",
+          "region": "SG",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "33198936.94"
+        },
+        {
+          "rank": 10,
+          "username": "jtym****",
+          "region": "SG",
+          "game": "icn-casino_evo",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "28580622.27"
+        }
+      ]
+    },
+    "05": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "engh****",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "12082024.87"
+        },
+        {
+          "rank": 2,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "11006741.40"
+        },
+        {
+          "rank": 3,
+          "username": "cece****",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "10973734.76"
+        },
+        {
+          "rank": 4,
+          "username": "jovy****",
+          "region": "MY",
+          "game": "icn-slot_fs",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "9441933.78"
+        },
+        {
+          "rank": 5,
+          "username": "ongch*****",
+          "region": "MY",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "8222828.78"
+        },
+        {
+          "rank": 6,
+          "username": "nick****",
+          "region": "SG",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "7160244.38"
+        },
+        {
+          "rank": 7,
+          "username": "meil****",
+          "region": "MY",
+          "game": "icn-slot_advantplay",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "5566940.00"
+        },
+        {
+          "rank": 8,
+          "username": "shar****",
+          "region": "SG",
+          "game": "icn-slot_pgs",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "4551690.34"
+        },
+        {
+          "rank": 9,
+          "username": "chrisc******",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "2973186.98"
+        },
+        {
+          "rank": 10,
+          "username": "chie****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "1885575.46"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "alexf*****",
+          "region": "MY",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "13408129.25"
+        },
+        {
+          "rank": 2,
+          "username": "denn****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "11495519.88"
+        },
+        {
+          "rank": 3,
+          "username": "robi****",
+          "region": "MY",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "9032064.06"
+        },
+        {
+          "rank": 4,
+          "username": "allen*****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "8610562.23"
+        },
+        {
+          "rank": 5,
+          "username": "xion****",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "7724448.53"
+        },
+        {
+          "rank": 6,
+          "username": "cammyw******",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "7366170.16"
+        },
+        {
+          "rank": 7,
+          "username": "stev****",
+          "region": "MY",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "5629527.93"
+        },
+        {
+          "rank": 8,
+          "username": "jamest******",
+          "region": "SG",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "4591910.28"
+        },
+        {
+          "rank": 9,
+          "username": "lisa****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "3457748.72"
+        },
+        {
+          "rank": 10,
+          "username": "jtym****",
+          "region": "SG",
+          "game": "icn-casino_evo",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "3344540.93"
+        }
+      ]
+    },
+    "06": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "engh****",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "10882244.52"
+        },
+        {
+          "rank": 2,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "7206066.13"
+        },
+        {
+          "rank": 3,
+          "username": "boey****",
+          "region": "SG",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "4339768.66"
+        },
+        {
+          "rank": 4,
+          "username": "JL ***",
+          "region": "MY",
+          "game": "icn-slot_betsoft",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "4174532.91"
+        },
+        {
+          "rank": 5,
+          "username": "Qian****",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "3735421.02"
+        },
+        {
+          "rank": 6,
+          "username": "cece****",
+          "region": "MY",
+          "game": "icn-slot_jiligames",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "3354572.78"
+        },
+        {
+          "rank": 7,
+          "username": "chrisc******",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "2999403.47"
+        },
+        {
+          "rank": 8,
+          "username": "Stanle******",
+          "region": "SG",
+          "game": "icn-slot_ns",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "2512877.71"
+        },
+        {
+          "rank": 9,
+          "username": "CyCh****",
+          "region": "MY",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "1854413.52"
+        },
+        {
+          "rank": 10,
+          "username": "elly2*****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "968417.86"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "kim ****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "8888.00",
+          "bonusSGD": "2540.00",
+          "validAmount": "10069224.06"
+        },
+        {
+          "rank": 2,
+          "username": "robi****",
+          "region": "MY",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "6888.00",
+          "bonusSGD": "1968.00",
+          "validAmount": "9052929.07"
+        },
+        {
+          "rank": 3,
+          "username": "xion****",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "8344073.04"
+        },
+        {
+          "rank": 4,
+          "username": "Christ******",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "2888.00",
+          "bonusSGD": "825.00",
+          "validAmount": "7648079.06"
+        },
+        {
+          "rank": 5,
+          "username": "cammyw******",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "7613884.16"
+        },
+        {
+          "rank": 6,
+          "username": "phua****",
+          "region": "MY",
+          "game": "icn-casino_sexy_baccarat",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "6687503.37"
+        },
+        {
+          "rank": 7,
+          "username": "jamest******",
+          "region": "SG",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "6409046.62"
+        },
+        {
+          "rank": 8,
+          "username": "sk**",
+          "region": "MY",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "5135226.39"
+        },
+        {
+          "rank": 9,
+          "username": "allen*****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "288.00",
+          "bonusSGD": "82.00",
+          "validAmount": "4649823.28"
+        },
+        {
+          "rank": 10,
+          "username": "leet****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "3979634.26"
+        }
+      ]
+    },
+    "07": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "boey****",
+          "region": "SG",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "4395974.56"
+        },
+        {
+          "rank": 2,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "4289649.16"
+        },
+        {
+          "rank": 3,
+          "username": "engh****",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "4241331.48"
+        },
+        {
+          "rank": 4,
+          "username": "JL ***",
+          "region": "MY",
+          "game": "icn-slot_betsoft",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "4202558.24"
+        },
+        {
+          "rank": 5,
+          "username": "Qian****",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "4160188.15"
+        },
+        {
+          "rank": 6,
+          "username": "cece****",
+          "region": "MY",
+          "game": "icn-slot_jiligames",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "3516771.51"
+        },
+        {
+          "rank": 7,
+          "username": "chrisc******",
+          "region": "MY",
+          "game": "icn-slot_918kiss",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "2309857.94"
+        },
+        {
+          "rank": 8,
+          "username": "Stanl*****",
+          "region": "SG",
+          "game": "icn-slot_ns",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "2050338.03"
+        },
+        {
+          "rank": 9,
+          "username": "Haki****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "1899784.29"
+        },
+        {
+          "rank": 10,
+          "username": "Chie****",
+          "region": "MY",
+          "game": "icn-slot_pragmatic",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "1558068.50"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "jtym****",
+          "region": "SG",
+          "game": "icn-casino_evo",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "24904188.75"
+        },
+        {
+          "rank": 2,
+          "username": "Christ******",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "8809526.98"
+        },
+        {
+          "rank": 3,
+          "username": "robi****",
+          "region": "MY",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "6653150.83"
+        },
+        {
+          "rank": 4,
+          "username": "kim ****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "6544880.15"
+        },
+        {
+          "rank": 5,
+          "username": "xion****",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "5481467.52"
+        },
+        {
+          "rank": 6,
+          "username": "phua****",
+          "region": "MY",
+          "game": "icn-casino_sexy_baccarat",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "4308182.97"
+        },
+        {
+          "rank": 7,
+          "username": "cammyw******",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "4238243.02"
+        },
+        {
+          "rank": 8,
+          "username": "sk**",
+          "region": "MY",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "3800855.53"
+        },
+        {
+          "rank": 9,
+          "username": "allen*****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "3667862.54"
+        },
+        {
+          "rank": 10,
+          "username": "jame****",
+          "region": "SG",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "3136233.89"
+        }
+      ]
+    },
+    "08": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "5046403.29"
+        },
+        {
+          "rank": 2,
+          "username": "lok***",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "4818333.47"
+        },
+        {
+          "rank": 3,
+          "username": "engh****",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "4464828.93"
+        },
+        {
+          "rank": 4,
+          "username": "luckyb******",
+          "region": "MY",
+          "game": "icn-slot_pgs",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "4263529.08"
+        },
+        {
+          "rank": 5,
+          "username": "boey****",
+          "region": "SG",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "3844728.18"
+        },
+        {
+          "rank": 6,
+          "username": "JL ***",
+          "region": "MY",
+          "game": "icn-slot_betsoft",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "3757770.12"
+        },
+        {
+          "rank": 7,
+          "username": "Soo***",
+          "region": "SG",
+          "game": "icn-slot_betsoft",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "3503387.43"
+        },
+        {
+          "rank": 8,
+          "username": "Stanl*****",
+          "region": "SG",
+          "game": "icn-slot_ns",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "3149814.57"
+        },
+        {
+          "rank": 9,
+          "username": "beau****",
+          "region": "MY",
+          "game": "icn-slot_spade",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "3012066.98"
+        },
+        {
+          "rank": 10,
+          "username": "kon***",
+          "region": "SG",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "1989651.25"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "ro**",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "19208590.29"
+        },
+        {
+          "rank": 2,
+          "username": "Chiris******",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "16567604.63"
+        },
+        {
+          "rank": 3,
+          "username": "Suan****",
+          "region": "SG",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "16360053.76"
+        },
+        {
+          "rank": 4,
+          "username": "ec**",
+          "region": "MY",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "15511678.04"
+        },
+        {
+          "rank": 5,
+          "username": "kim ****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "13499159.10"
+        },
+        {
+          "rank": 6,
+          "username": "xion****",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "13419663.64"
+        },
+        {
+          "rank": 7,
+          "username": "jtym****",
+          "region": "SG",
+          "game": "icn-casino_evo",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "11624351.62"
+        },
+        {
+          "rank": 8,
+          "username": "ck4***",
+          "region": "SG",
+          "game": "icn-casino_microgaming",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "11324433.32"
+        },
+        {
+          "rank": 9,
+          "username": "phua****",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "9808402.41"
+        },
+        {
+          "rank": 10,
+          "username": "cammyw******",
+          "region": "SG",
+          "game": "icn-casino_won",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "8681564.48"
+        }
+      ]
+    },
+    "09": {
+      "slot": [
+        {
+          "rank": 1,
+          "username": "waimi*****",
+          "region": "SG",
+          "game": "icn-slot_microgaming",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "2821699.94"
+        },
+        {
+          "rank": 2,
+          "username": "engh****",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "2625639.81"
+        },
+        {
+          "rank": 3,
+          "username": "lee***",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "2416231.30"
+        },
+        {
+          "rank": 4,
+          "username": "boey****",
+          "region": "SG",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "2213263.36"
+        },
+        {
+          "rank": 5,
+          "username": "lok***",
+          "region": "MY",
+          "game": "icn-slot_bng",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "2191941.96"
+        },
+        {
+          "rank": 6,
+          "username": "may***",
+          "region": "SG",
+          "game": "icn-slot_spade",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "2150772.01"
+        },
+        {
+          "rank": 7,
+          "username": "luckyb******",
+          "region": "MY",
+          "game": "icn-slot_pgs",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "1900641.15"
+        },
+        {
+          "rank": 8,
+          "username": "sohz****",
+          "region": "MY",
+          "game": "icn-slot_betsoft",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "1823010.15"
+        },
+        {
+          "rank": 9,
+          "username": "beau****",
+          "region": "MY",
+          "game": "icn-slot_spade",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "1651396.36"
+        },
+        {
+          "rank": 10,
+          "username": "elly2*****",
+          "region": "MY",
+          "game": "icn-slot_ace333",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "1365049.01"
+        }
+      ],
+      "casino": [
+        {
+          "rank": 1,
+          "username": "ro**",
+          "region": "MY",
+          "game": "icn-casino_won",
+          "bonusMYR": "3888.00",
+          "bonusSGD": "1110.00",
+          "validAmount": "12043968.20"
+        },
+        {
+          "rank": 2,
+          "username": "Christ******",
+          "region": "MY",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "1888.00",
+          "bonusSGD": "540.00",
+          "validAmount": "10175961.79"
+        },
+        {
+          "rank": 3,
+          "username": "chri****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "888.00",
+          "bonusSGD": "254.00",
+          "validAmount": "9371523.72"
+        },
+        {
+          "rank": 4,
+          "username": "long****",
+          "region": "SG",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "688.00",
+          "bonusSGD": "197.00",
+          "validAmount": "9142584.21"
+        },
+        {
+          "rank": 5,
+          "username": "joey****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "388.00",
+          "bonusSGD": "110.00",
+          "validAmount": "8924221.91"
+        },
+        {
+          "rank": 6,
+          "username": "kiml****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "188.00",
+          "bonusSGD": "54.00",
+          "validAmount": "7639506.33"
+        },
+        {
+          "rank": 7,
+          "username": "benl****",
+          "region": "SG",
+          "game": "icn-casino_ppl",
+          "bonusMYR": "88.00",
+          "bonusSGD": "25.00",
+          "validAmount": "7493927.85"
+        },
+        {
+          "rank": 8,
+          "username": "fmt1****",
+          "region": "MY",
+          "game": "icn-casino_evo",
+          "bonusMYR": "68.00",
+          "bonusSGD": "20.00",
+          "validAmount": "4635723.95"
+        },
+        {
+          "rank": 9,
+          "username": "king8*****",
+          "region": "MY",
+          "game": "icn-casino_ezugi",
+          "bonusMYR": "38.00",
+          "bonusSGD": "11.00",
+          "validAmount": "3730301.50"
+        },
+        {
+          "rank": 10,
+          "username": "jtym****",
+          "region": "SG",
+          "game": "icn-casino_evo",
+          "bonusMYR": "18.00",
+          "bonusSGD": "5.00",
+          "validAmount": "3686498.54"
+        }
+      ]
+    }
+  }
+}
