@@ -379,10 +379,10 @@
           "rank": 1,
           "username": "ling****",
           "region": "MY",
-          "game": "icn-slot_askmebet",
+          "game": "icn-slot_pragmatic",
           "bonusMYR": "3888.00",
           "bonusSGD": "1110.00",
-          "validAmount": "1855092.56"
+          "validAmount": "2336674.59"
         },
         {
           "rank": 2,
@@ -391,7 +391,7 @@
           "game": "icn-slot_bng",
           "bonusMYR": "1888.00",
           "bonusSGD": "540.00",
-          "validAmount": "1522021.36"
+          "validAmount": "1889741.73"
         },
         {
           "rank": 3,
@@ -400,7 +400,7 @@
           "game": "icn-slot_advantplay",
           "bonusMYR": "888.00",
           "bonusSGD": "254.00",
-          "validAmount": "1521607.42"
+          "validAmount": "1881924.06"
         },
         {
           "rank": 4,
@@ -409,7 +409,7 @@
           "game": "icn-slot_ace333",
           "bonusMYR": "688.00",
           "bonusSGD": "197.00",
-          "validAmount": "1433358.91"
+          "validAmount": "1742534.43"
         },
         {
           "rank": 5,
@@ -418,7 +418,7 @@
           "game": "icn-slot_microgaming",
           "bonusMYR": "388.00",
           "bonusSGD": "110.00",
-          "validAmount": "1251630.53"
+          "validAmount": "1548016.64"
         },
         {
           "rank": 6,
@@ -427,16 +427,16 @@
           "game": "icn-slot_fs",
           "bonusMYR": "188.00",
           "bonusSGD": "54.00",
-          "validAmount": "1242466.29"
+          "validAmount": "1526245.59"
         },
         {
           "rank": 7,
           "username": "sula****",
           "region": "MY",
-          "game": "icn-slot_fs",
+          "game": "icn-slot_joker",
           "bonusMYR": "88.00",
           "bonusSGD": "25.00",
-          "validAmount": "1223257.54"
+          "validAmount": "1513047.26"
         },
         {
           "rank": 8,
@@ -445,7 +445,7 @@
           "game": "icn-slot_bng",
           "bonusMYR": "68.00",
           "bonusSGD": "20.00",
-          "validAmount": "1217625.61"
+          "validAmount": "1498897.13"
         },
         {
           "rank": 9,
@@ -454,7 +454,7 @@
           "game": "icn-slot_pragmatic",
           "bonusMYR": "38.00",
           "bonusSGD": "11.00",
-          "validAmount": "1193592.00"
+          "validAmount": "1418721.10"
         },
         {
           "rank": 10,
@@ -463,7 +463,7 @@
           "game": "icn-slot_pragmatic",
           "bonusMYR": "18.00",
           "bonusSGD": "5.00",
-          "validAmount": "933662.41"
+          "validAmount": "1120021.43"
         }
       ],
       "casino": [
@@ -474,7 +474,7 @@
           "game": "icn-casino_evo",
           "bonusMYR": "3888.00",
           "bonusSGD": "1110.00",
-          "validAmount": "6985611.92"
+          "validAmount": "7700240.02"
         },
         {
           "rank": 2,
@@ -483,7 +483,7 @@
           "game": "icn-casino_ppl",
           "bonusMYR": "1888.00",
           "bonusSGD": "540.00",
-          "validAmount": "6668726.57"
+          "validAmount": "7334265.48"
         },
         {
           "rank": 3,
@@ -492,7 +492,7 @@
           "game": "icn-casino_microgaming",
           "bonusMYR": "888.00",
           "bonusSGD": "254.00",
-          "validAmount": "5730789.18"
+          "validAmount": "6244840.97"
         },
         {
           "rank": 4,
@@ -501,7 +501,7 @@
           "game": "icn-casino_sexy_baccarat",
           "bonusMYR": "688.00",
           "bonusSGD": "197.00",
-          "validAmount": "5548463.39"
+          "validAmount": "6021192.47"
         },
         {
           "rank": 5,
@@ -510,7 +510,7 @@
           "game": "icn-casino_evo",
           "bonusMYR": "388.00",
           "bonusSGD": "110.00",
-          "validAmount": "4246252.94"
+          "validAmount": "4572789.79"
         },
         {
           "rank": 6,
@@ -519,7 +519,7 @@
           "game": "icn-casino_ezugi",
           "bonusMYR": "188.00",
           "bonusSGD": "54.00",
-          "validAmount": "3801796.71"
+          "validAmount": "4099857.57"
         },
         {
           "rank": 7,
@@ -528,7 +528,7 @@
           "game": "icn-casino_evo",
           "bonusMYR": "88.00",
           "bonusSGD": "25.00",
-          "validAmount": "3137114.52"
+          "validAmount": "3356085.11"
         },
         {
           "rank": 8,
@@ -537,7 +537,7 @@
           "game": "icn-casino_microgaming",
           "bonusMYR": "68.00",
           "bonusSGD": "20.00",
-          "validAmount": "2554512.57"
+          "validAmount": "2694499.86"
         },
         {
           "rank": 9,
@@ -546,7 +546,7 @@
           "game": "icn-casino_ppl",
           "bonusMYR": "38.00",
           "bonusSGD": "11.00",
-          "validAmount": "2224689.15"
+          "validAmount": "2379972.45"
         },
         {
           "rank": 10,
@@ -555,7 +555,7 @@
           "game": "icn-casino_evo",
           "bonusMYR": "18.00",
           "bonusSGD": "5.00",
-          "validAmount": "1938258.29"
+          "validAmount": "2166980.53"
         }
       ]
     },
